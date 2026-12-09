@@ -4,7 +4,8 @@
 The excuse, in a single breath: the speaker answered to a stranger's
 name at the coffee bar, kept nodding, and walked out with a latte and
 a loyalty card — the morning gone to a small social lie nobody can
-back out of. It is written exactly as-is, one line, no trailing
+back out of. The excuse itself is one sentence of 121 characters,
+so it fits the gate with room to spare. It is written exactly as-is, one line, no trailing
 newline, so the bytes are identical on every run.
 
 The script is deliberately boring: it checks the line against the
